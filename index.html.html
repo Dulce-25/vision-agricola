@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Visión Agrícola</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f5f7f6;
+        }
+
+        /* MENÚ */
+        nav {
+            background-color: #1b5e20;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ENCABEZADO */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                        url("https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        /* SECCIONES */
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #1b5e20;
+            text-align: center;
+        }
+
+        /* TARJETAS */
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #2e7d32;
+        }
+
+        /* BOTÓN */
+        .btn {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background-color: #1ebe5d;
+        }
+
+        /* PIE */
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+     <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<header id="inicio">
+    <h1>Visión Agrícola</h1>
+    <p>Monitoreo inteligente de cultivos con drones en Honduras</p>
+</header>
+
+<section>
+    <h2>¿Quiénes somos?</h2>
+    <p style="text-align:center;">
+        Somos un emprendimiento que utiliza drones y análisis NDVI para ayudar a agricultores
+        a mejorar la productividad, optimizar el riego y tomar mejores decisiones.
+    </p>
+</section>
+
+<section id="servicios">
+    <h2>Nuestros servicios</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🌱 Monitoreo de cultivos</h3>
+            <p>Evaluación visual y técnica del estado de los cultivos.</p>
+        </div>
+        <div class="card">
+            <h3>💧 Supervisión de riego</h3>
+            <p>Identificación de zonas con exceso o falta de agua.</p>
+        </div>
+        <div class="card">
+            <h3>🛰️ Mapas NDVI</h3>
+            <p>Análisis de la salud vegetal para decisiones estratégicas.</p>
+        </div>
+    </div>
+</section>
+
+<section id="beneficios">
+    <h2>Beneficios</h2>
+    <div class="cards">
+        <div class="card">⏱️ Ahorro de tiempo y costos</div>
+        <div class="card">🔍 Detección temprana de problemas</div>
+        <div class="card">📈 Mayor rendimiento agrícola</div>
+        <div class="card">📊 Decisiones basadas en datos</div>
+    </div>
+</section>
+
+<section id="contacto" style="text-align:center;">
+    <h2>Contacto</h2>
+    <p>📍 Honduras</p>
+    <p>📧 contacto@visionagricola.com</p>
+    <a class="btn" href="https://wa.me/50400000000" target="_blank">
+        📱 Escríbenos por WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Visión Agrícola | Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
